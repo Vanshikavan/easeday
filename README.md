@@ -1,10 +1,8 @@
 # ✉️ EaseDay
 
-> **Grounded email replies, written from your real tools — not guessed.**
+> **Grounded email replies, written from your real tools - not guessed.**
 
 <img width="904" height="729" alt="Screenshot 2026-05-31 102712" src="https://github.com/user-attachments/assets/0dab22ba-73e1-41ed-ad8d-330352a86ce9" />
-
-<img width="1920" height="1080" alt="Screenshot 2026-05-31 114117" src="https://github.com/user-attachments/assets/bf95d38e-6635-4dfe-b282-1f7e77c526cd" />
 
 
 ---
