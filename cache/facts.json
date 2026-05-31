@@ -1,0 +1,233 @@
+{
+  "release_readiness": [
+    {
+      "identifier": "VTE-14",
+      "ticket": "Improve error tracking",
+      "state_name": "Backlog",
+      "priority": 0,
+      "assignee_name": null,
+      "open_prs_in_repo": 0,
+      "prs_merged_this_week": 1,
+      "recent_errors_7d": 3
+    },
+    {
+      "identifier": "VTE-9",
+      "ticket": "Optimize GitHub sync",
+      "state_name": "In Progress",
+      "priority": 0,
+      "assignee_name": null,
+      "open_prs_in_repo": 0,
+      "prs_merged_this_week": 1,
+      "recent_errors_7d": 3
+    },
+    {
+      "identifier": "VTE-8",
+      "ticket": "Fix login session timeout",
+      "state_name": "In Progress",
+      "priority": 0,
+      "assignee_name": null,
+      "open_prs_in_repo": 0,
+      "prs_merged_this_week": 1,
+      "recent_errors_7d": 3
+    },
+    {
+      "identifier": "VTE-7",
+      "ticket": "Add AI summary generation",
+      "state_name": "In Progress",
+      "priority": 0,
+      "assignee_name": null,
+      "open_prs_in_repo": 0,
+      "prs_merged_this_week": 1,
+      "recent_errors_7d": 3
+    },
+    {
+      "identifier": "VTE-13",
+      "ticket": "Deploy initial beta version",
+      "state_name": "Todo",
+      "priority": 0,
+      "assignee_name": null,
+      "open_prs_in_repo": 0,
+      "prs_merged_this_week": 1,
+      "recent_errors_7d": 3
+    },
+    {
+      "identifier": "VTE-12",
+      "ticket": "Add retry logic for failed requests",
+      "state_name": "Todo",
+      "priority": 0,
+      "assignee_name": null,
+      "open_prs_in_repo": 0,
+      "prs_merged_this_week": 1,
+      "recent_errors_7d": 3
+    },
+    {
+      "identifier": "VTE-11",
+      "ticket": "Improve notification handling",
+      "state_name": "Todo",
+      "priority": 0,
+      "assignee_name": null,
+      "open_prs_in_repo": 0,
+      "prs_merged_this_week": 1,
+      "recent_errors_7d": 3
+    }
+  ],
+  "blockers": [
+    {
+      "identifier": "VTE-9",
+      "ticket": "Optimize GitHub sync",
+      "state_name": "In Progress",
+      "priority": 0,
+      "assignee_name": null,
+      "open_prs_in_repo": 0,
+      "stale_prs": 0
+    },
+    {
+      "identifier": "VTE-8",
+      "ticket": "Fix login session timeout",
+      "state_name": "In Progress",
+      "priority": 0,
+      "assignee_name": null,
+      "open_prs_in_repo": 0,
+      "stale_prs": 0
+    },
+    {
+      "identifier": "VTE-7",
+      "ticket": "Add AI summary generation",
+      "state_name": "In Progress",
+      "priority": 0,
+      "assignee_name": null,
+      "open_prs_in_repo": 0,
+      "stale_prs": 0
+    }
+  ],
+  "bug_status": [
+    {
+      "short_id": "EASEDAY-API-2",
+      "error": "NameError: name 'user_name' is not defined",
+      "count": 1,
+      "user_count": 0,
+      "last_seen": "2026-05-29T10:09:59Z",
+      "level": "error",
+      "status": "unresolved",
+      "tickets_in_progress": 3,
+      "tickets_remaining": 7
+    },
+    {
+      "short_id": "EASEDAY-API-1",
+      "error": "ZeroDivisionError: division by zero",
+      "count": 1,
+      "user_count": 0,
+      "last_seen": "2026-05-29T10:07:53Z",
+      "level": "error",
+      "status": "unresolved",
+      "tickets_in_progress": 3,
+      "tickets_remaining": 7
+    },
+    {
+      "short_id": "EASEDAY-API-3",
+      "error": "IndexError: list index out of range",
+      "count": 1,
+      "user_count": 0,
+      "last_seen": "2026-05-29T10:11:19Z",
+      "level": "error",
+      "status": "unresolved",
+      "tickets_in_progress": 3,
+      "tickets_remaining": 7
+    }
+  ],
+  "project_status": [
+    {
+      "identifier": "VTE-14",
+      "title": "Improve error tracking",
+      "state_name": "Backlog",
+      "priority": 0,
+      "assignee_name": null
+    },
+    {
+      "identifier": "VTE-10",
+      "title": "Create onboarding tutorial",
+      "state_name": "Done",
+      "priority": 0,
+      "assignee_name": null
+    },
+    {
+      "identifier": "VTE-6",
+      "title": "Improve dashboard responsiveness",
+      "state_name": "Done",
+      "priority": 0,
+      "assignee_name": null
+    },
+    {
+      "identifier": "VTE-5",
+      "title": "Setup authentication",
+      "state_name": "Done",
+      "priority": 0,
+      "assignee_name": null
+    },
+    {
+      "identifier": "VTE-9",
+      "title": "Optimize GitHub sync",
+      "state_name": "In Progress",
+      "priority": 0,
+      "assignee_name": null
+    },
+    {
+      "identifier": "VTE-8",
+      "title": "Fix login session timeout",
+      "state_name": "In Progress",
+      "priority": 0,
+      "assignee_name": null
+    },
+    {
+      "identifier": "VTE-7",
+      "title": "Add AI summary generation",
+      "state_name": "In Progress",
+      "priority": 0,
+      "assignee_name": null
+    },
+    {
+      "identifier": "VTE-13",
+      "title": "Deploy initial beta version",
+      "state_name": "Todo",
+      "priority": 0,
+      "assignee_name": null
+    },
+    {
+      "identifier": "VTE-12",
+      "title": "Add retry logic for failed requests",
+      "state_name": "Todo",
+      "priority": 0,
+      "assignee_name": null
+    },
+    {
+      "identifier": "VTE-11",
+      "title": "Improve notification handling",
+      "state_name": "Todo",
+      "priority": 0,
+      "assignee_name": null
+    }
+  ],
+  "account_issue": [
+    {
+      "title": "NameError: name 'user_name' is not defined",
+      "count": 1,
+      "last_seen": "2026-05-29T10:09:59Z",
+      "level": "error",
+      "short_id": "EASEDAY-API-2"
+    },
+    {
+      "title": "ZeroDivisionError: division by zero",
+      "count": 1,
+      "last_seen": "2026-05-29T10:07:53Z",
+      "level": "error",
+      "short_id": "EASEDAY-API-1"
+    },
+    {
+      "title": "IndexError: list index out of range",
+      "count": 1,
+      "last_seen": "2026-05-29T10:11:19Z",
+      "level": "error",
+      "short_id": "EASEDAY-API-3"
+    }
+  ]
+}
